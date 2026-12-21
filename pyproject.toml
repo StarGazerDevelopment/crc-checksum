@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crc-checksum"
+version = "1.0.0"
+description = "Zero-dependency CRC32C/CRC32/CRC16/Adler-32 checksums and manifest verification (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+crc-checksum = "crc_checksum.cli:main"
